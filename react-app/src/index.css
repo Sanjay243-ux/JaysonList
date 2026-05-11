@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #0866ff; /* Facebook Blue */
+  --primary-hover: #075ce6;
+  --bg-color: #f0f2f5; /* Facebook Gray Background */
+  --card-bg: #ffffff; /* White Cards */
+  --text-primary: #050505;
+  --text-secondary: #65676b;
+  --border-color: #ced0d4;
+  --danger-color: #fa383e;
+  --success-color: #00a400;
+  --hover-overlay: rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  /* Facebook's actual font stack */
+  font-family:
+    Segoe UI,
+    Historic,
+    Segoe UI,
+    Helvetica,
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: #bcc0c4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
